@@ -1,0 +1,16 @@
+{
+  "name": "table-filter-reproduction",
+  "private": true,
+  "scripts": {
+    "start": "vite",
+    "dev": "vite"
+  },
+  "dependencies": {
+    "antd": "6.7.2",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "vite": "5.4.21"
+  }
+}

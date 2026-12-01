@@ -1,0 +1,17 @@
+{
+  "name": "pro-theme-reproduction",
+  "private": true,
+  "scripts": {
+    "start": "vite",
+    "dev": "vite"
+  },
+  "dependencies": {
+    "antd": "6.7.2",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "@ant-design/pro-components": "3.1.16-0"
+  },
+  "devDependencies": {
+    "vite": "5.4.21"
+  }
+}
