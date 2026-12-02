@@ -1,0 +1,16 @@
+{
+  "name": "radio-reproduction",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "start": "vite"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "antd": "6.7.2"
+  },
+  "devDependencies": {
+    "vite": "5.4.21"
+  }
+}

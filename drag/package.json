@@ -1,0 +1,17 @@
+{
+  "name": "drag-reproduction",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "start": "vite"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "antd": "6.7.2",
+    "@ant-design/pro-components": "3.1.16-0"
+  },
+  "devDependencies": {
+    "vite": "5.4.21"
+  }
+}
